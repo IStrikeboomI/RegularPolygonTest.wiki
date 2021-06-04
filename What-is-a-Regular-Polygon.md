@@ -56,7 +56,7 @@ Using trigonometry you can find the other sides
 
 c++ trigonometry using std uses radians instead of degrees
 
-we can convert degrees to radians by doing degree * (pi/180)
+we can convert degrees to radians by doing degree * (pi/180) <br/><br/>
 
 
 finding apothem with only r can be done with r * sin(radian)
@@ -69,7 +69,7 @@ finding radius with only s/2 can be done with (s/2) / cos(radian)
 
 finding s/2 with only a can be done with a / tan(radian)
 
-finding s/2 with only r can be done with r * cos(radian)
+finding s/2 with only r can be done with r * cos(radian) <br/><br/>
 
 
 Lets say we have a regular octogon (8 sides) with side length of 4
