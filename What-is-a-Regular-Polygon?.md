@@ -21,7 +21,7 @@
      \        a|  \r     /s
       \        |_  \    /
 	   \       |_|  \  /
-	---------------
+	    ---------------
 				  s/2	
 Here we have a regular polygon with 6 sides (hexagon)
 
