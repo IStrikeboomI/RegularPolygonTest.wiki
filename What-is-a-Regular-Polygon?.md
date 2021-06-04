@@ -13,16 +13,16 @@
  Single Interior Angle is found with (Total Interior Angles) / sides
 
         ---------------
-       /	    120\
+       /			120\
       /                 \
      /                   \
     /          O          \
     \          | \        /
      \        a|  \r     /s
       \        |_  \    /
-       \       |_|  \  /
-	---------------
-		s/2	
+	   \       |_|  \  /
+		---------------
+				  s/2	
 Here we have a regular polygon with 6 sides (hexagon)
 
 a = Apothem
