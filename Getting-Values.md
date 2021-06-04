@@ -2,7 +2,7 @@ You can get the number of sides, total interior angles, single interior angles, 
 
 If you want to get the apothem, radius, perimeter, side length, or area you need to set a value first or else you'll get a value of 0
 
-The avalible get functions are:
+The available get functions are:
 ```c++
 unsigned int getSides()
 double getSingleSideLength() 
