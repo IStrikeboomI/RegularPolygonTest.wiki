@@ -22,7 +22,7 @@
       \        |_  \    /
 	   \       |_|  \  /
 	    ---------------
-				  s/2	
+		s/2	
 Here we have a regular polygon with 6 sides (hexagon)
 
 a = Apothem
