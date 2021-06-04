@@ -46,7 +46,7 @@ you can get the angle for the triangle by doing half of the interior angle becau
         |    \
         |   0 \
          -----
-	     s/2
+	        s/2
 		
 Since you already know the interior angle based on the amount of sides, you can find 0 by the number of sides
 
