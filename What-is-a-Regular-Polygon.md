@@ -47,7 +47,7 @@ you can get the angle for the triangle by doing half of the interior angle becau
         |   0 \
          -----
 	      s/2
-		
+	
 Since you already know the interior angle based on the amount of sides, you can find 0 by the number of sides
 
 you also only need one of the three numbers for the triangle to solve the rest because it's a right triangle and you have the angle
@@ -58,7 +58,7 @@ c++ trigonometry using std uses radians instead of degrees
 
 we can convert degrees to radians by doing degree * (pi/180)
 
-		
+
 finding apothem with only r can be done with r * sin(radian)
 
 finding apothem with only s/2 can be done with (s/2) * tan(radian)
