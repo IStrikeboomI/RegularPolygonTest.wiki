@@ -13,7 +13,7 @@
  Single Interior Angle is found with (Total Interior Angles) / sides
 
         ---------------
-       /	       120\
+       /	        120\
       /                 \
      /                   \
     /          O          \
