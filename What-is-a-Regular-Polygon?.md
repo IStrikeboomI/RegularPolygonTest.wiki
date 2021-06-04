@@ -1,10 +1,17 @@
  Regular Polygons are polygons where all the sides are equal and all the interior angles are equal
+
  Apothem is the length from the center of the polygon to the center of any side length
+
  Radius is the length from the center of the polygon to any vertex
+
  Perimeter is found through sides * Single Side Length
+
  Area is found with (perimeter * apothem) / 2
+
  Total Interior Angles is the sum of all the interior angles and found with (sides - 2) * 180
+
  Single Interior Angle is found with (Total Interior Angles) / sides
+
         ---------------
        /	    120\
       /                 \
